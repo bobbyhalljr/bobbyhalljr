@@ -71,25 +71,22 @@
     <th>Tech</th>
     <th>Link</th>
   </tr>
+
   <tr>
-    <td><strong>TaxJoy</strong></td>
-    <td>AI-powered tax assistant platform helping CPAs automate docs, and prep </td>
-    <td>Next.js • TypeScript • Vercel AI SDK • LangGraph • AI agents • Tailwind</td>
-    <td><a href="https://gettaxjoy.com">→ Live Site</a></td>
+    <td><strong>Helix Engineering</strong></td>
+    <td>Engineering intelligence platform that builds a living Engineering Graph to help teams understand software changes, technical context, dependencies, risk, and the reasoning behind engineering decisions.</td>
+    <td>Next.js • TypeScript • AI/ML • Knowledge Graphs • LLMs • RAG • GitHub Integrations • PostgreSQL</td>
+    <td><a href="https://helix-engineering.dev">→ Visit Helix</a></td>
   </tr>
+
   <tr>
-    <td><strong>AI Agent with LangGraph (Part 2)</strong></td>
-    <td>Building intelligent AI agents using LangGraph, TypeScript, Next.js, Tailwind, Pinecone vector DB</td>
-    <td>LangGraph • Next.js • TypeScript • Tailwind • Pinecone</td>
-    <td><a href="https://dev.to/bobbyhalljr/building-an-ai-agent-with-langgraph-typescript-nextjs-tailwindcss-and-pinecone-part-2-3n8">→ Read on DEV.to</a></td>
-  </tr>
-  <tr>
-    <td><strong>Dynamic Prompt Engine – TaxJoy</strong></td>
-    <td>Dynamic prompt system for AI SaaS to handle complex tax queries reliably</td>
-    <td>Next.js • Vercel AI SDK • Prompt engineering • TypeScript</td>
-    <td><a href="https://dev.to/bobbyhalljr/building-a-dynamic-prompt-engine-for-an-ai-saas-taxjoy-nextjs-vercel-ai-sdk-11ff">→ Read on DEV.to</a></td>
+    <td><strong>Roster</strong></td>
+    <td>AI employee platform for creating autonomous workers that own recurring business workflows using context, memory, tools, schedules, agent loops, and human approval guardrails.</td>
+    <td>Next.js • TypeScript • AI Agents • LLMs • RAG • Agentic Workflows • Automation • PostgreSQL</td>
+    <td><a href="https://get-roster.com">→ Visit Roster</a></td>
   </tr>
 </table>
+
 
 → [See all repositories →](https://github.com/bobbyhalljr?tab=repositories)
 <br/>
