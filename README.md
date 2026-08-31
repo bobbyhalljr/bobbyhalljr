@@ -33,7 +33,7 @@
 <br/>
 
 ## 🚀 About Me
-- 💻 I have 6+ years of experience as a full stack web developer 
+- 💻 I have 8 years of experience as a full stack web developer 
 
 - 🌱 I’m currently deep-diving into **AI agents**, **AI engineering**, **Langchain & LangGraph**, **TypeScript**, and **scalable AI systems**
 
